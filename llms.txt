@@ -10,3 +10,6 @@
 - 주차: 건물 지하주차장 협소. 옆 대백마트 건물 더원 유료주차장 이용 시 주차비 2,000원 지원
 - 네이버 지도: https://map.naver.com/p/entry/place/2024764665
 - 카카오맵: https://place.map.kakao.com/2017527078
+
+## 소식
+- [이용 안내 (2026-12-06)](https://rkskek761.github.io/lilikiki/news/2026-12-06-guide.html): 공간, 영업시간, 요금, 예약 수칙, 주차
